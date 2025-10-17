@@ -234,3 +234,10 @@ target_user TEXT, outcome TEXT
 
 ## 14) Licença
 Uso acadêmico/educacional.
+
+
+## 📜 Nota ética (uso de dados faciais)
+- Este projeto roda **localmente** e não envia dados para terceiros.  
+- Utilize apenas com **consentimento explícito** das pessoas filmadas.  
+- Evite armazenar vídeos/recortes desnecessários; prefira **descartar após o treino**.  
+- Não utilize para **discriminação**, **vigilância abusiva** ou fins que violem leis aplicáveis (ex.: LGPD).  
