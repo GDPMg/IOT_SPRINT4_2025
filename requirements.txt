@@ -1,0 +1,8 @@
+opencv-contrib-python==4.10.0.84
+numpy==1.26.4
+fastapi==0.110.0
+pydantic==2.7.1
+uvicorn[standard]==0.29.0
+requests==2.32.3
+streamlit==1.36.0
+pandas==2.2.2
